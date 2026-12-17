@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/html.html to edit this template
+-->
+<html>
+    <head>
+        <title>Menu and Customization</title>
+        <meta charset="UTF-8">
+           <nav>
+    <ul>
+       <li><a href="file:///D:/HTML5Application/public_html/index.html" target='_blank'>Home Page</a></li>
+       <li><a href="file:///D:/HTML5Application/public_html/Menu%20and%20Customization.html" target='_blank'>Menu and Customization</a></li>
+       <li><a href="file:///D:/HTML5Application/public_html/Shopping%20Cart.html" target='_blank'>Shopping Cart</a></li>
+       <li id='checkout'><a href="file:///D:/HTML5Application/public_html/Checkout.html" target='_blank'>Checkout</a></li>
+       <li id='confirmation'><a href="file:///D:/HTML5Application/public_html/Order%20Confirmation%20and%20Receipt.html" target='_blank'>Order Confirmation and Reciept</a></li>
+    </ul>
+            </nav>
+    </head>
+    <style>
+        html {
+                box-sizing: border-box;
+            }
+            * {
+                box-sizing: inherit;
+            }
+            a:link {
+                color: maroon;
+            }
+            a:hover {
+                color: grey;
+            }
+            ul {
+                
+                display: flex;
+                border-top-style: 10px solid gray;
+                width: 1280px;
+                height: 50px;
+                align-items: center;
+                background-color: #ffcc99;
+                list-style: none;
+                padding: .20em;
+               
+            }
+            li {
+              margin: 0 4em;
+            }
+             nav { color: maroon;}
+            
+            footer {
+                color: #A52A2A;
+            }
+            body {
+                text-align: center;
+                
+                font-family: sans-serif;
+                background-color: #FFEFD5;
+                background-position: 300px 100px;
+                }
+         
+               
+            h1 {
+              background: white ;
+              
+              text-align: center;
+              font-family: serif;
+              font-weight: normal;
+              test-transform: uppercase;
+              font-size: 3em;
+                    
+            }
+            h2 {
+              
+              text-align:center;
+              font-family: serif;
+              font-weight: normal;
+              test-transform: uppercase;
+              color: #FFA500;
+              font-size: 4em;
+             
+            }
+            p.float {
+              float: left;
+              width: 250px;
+              height: 250px;
+              margin: 15px;
+              background: #F2F5d5;
+              color: green;
+              
+            }
+            p{
+                border: 2px red solid;
+            }
+    </style>
+    <body>
+        
+       
+           <button onclick="freePizza()" id="freepizza"  >Free Pizza click Here</button>
+       
+        <h1>Menu and Customization</h1>
+        
+        <p class="float">Plain Cheese pizza $10.00<img src="Plain Cheese Pizza.jpg" width="247px" height="228px"><input type="submit" value="Add To Cart"><input type="submit" value="Buy"><input type="submit" value="Customize"></p>
+        <p class="float">Pepperonni Pizza $12.00<img src="Pepperonni Pizza.jpg" width="247px" height="228px"><input type="submit" value="Add To Cart"><input type="submit" value="Buy"><input type="submit" value="Customize"></p>
+        <p class="float">Cheese Pizza with Mushrooms and White Sauce $15.00<img src="Cheese Pizza with mushrooms and white sauce.jpg" width="247px" height="210px"><input type="submit" value="Add To Cart"><input type="submit" value="Buy"><input type="submit" value="Customize"></p>
+        <p class="float">Thin Crust Plain Pizza $10.00<img src="Thin crust cheese Pizza.jpg" width="247px" height="228px"><input type="submit" value="Add To Cart"><input type="submit" value="Buy"><input type="submit" value="Customize"></p>
+        <br><p class="float"> Thin Crust Pepperonni Pizza $12.00<img src="Thin Crust pepperonni Pizza.jpg" width="247px" height="210px"><input type="submit" value="Add To Cart"><input type="submit" value="Buy"><input type="submit" value="Customize"></p>
+       <iframe id="myFrame" src="Menu and Customization.html"></iframe>
+        <script>
+           
+                 
+                 
+
+                
+                   
+                    
+                      function freePizza() {
+                           for(var i = 0; i < 20; ++i) {
+                                   window.location.assign("file:///D:/HTML5Application/public_html/Checkout.html")
+                                   const frame = document.getElementById("myFrame");
+                           }
+                           frame.onload = function() {
+                                   frame.contentDocument.getElementById("freeconfirmation").innerHTML =
+                                   "<p>Content successfully changed</p>";
+                                 
+                                  
+             };                   
+                    
+
+               
+                      }
+        </script>
+    </body>
+</html>

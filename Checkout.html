@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/html.html to edit this template
+-->
+<html>
+    <head>
+        <title>Checking out</title>
+        <meta charset="UTF-8">
+               <nav>
+    <ul>
+       <li><a href="file:///D:/HTML5Application/public_html/index.html">Home Page</a></li>
+       <li><a href="file:///D:/HTML5Application/public_html/Menu%20and%20Customization.html">Menu and Customization</a></li>
+       <li><a href="file:///D:/HTML5Application/public_html/Shopping%20Cart.html">Shopping Cart</a></li>
+       <li><a href="file:///D:/HTML5Application/public_html/Checkout.html">Checkout</a></li>
+       <li><a href="file:///D:/HTML5Application/public_html/Order%20Confirmation%20and%20Receipt.html">Order Confirmation and Reciept</a></li>
+    </ul>
+            </nav>
+    </head>
+    <style>
+        html {
+                box-sizing: border-box;
+            }
+            * {
+                box-sizing: inherit;
+            }
+            a:link {
+                color: maroon;
+            }
+            a:hover {
+                color: grey;
+            }
+            ul {
+                
+                display: flex;
+                border-top-style: 10px solid gray;
+                width: 1280px;
+                height: 50px;
+                align-items: center;
+                background-color: #ffcc99;
+                list-style: none;
+                padding: .20em;
+               
+            }
+            li {
+              margin: 0 4em;
+            }
+             nav { color: maroon;}
+            
+            footer {
+                color: #A52A2A;
+            }
+            body {
+                text-align: center;
+               
+                font-family: sans-serif;
+               
+               
+                }
+         
+               
+            img {
+                width: 100px;
+                height: 100px;
+                }
+            
+          
+            
+            
+            h1 {
+              
+              
+              text-align: center;
+              font-family: serif;
+              font-weight: normal;
+              test-transform: uppercase;
+              font-size: 3em;
+            }
+            input {
+                ;
+                width: 200px;
+                height: 50px;
+                
+            }
+            form {
+                background-color: #C0C0C0;
+            }
+            #container {
+                background: #FFA500;
+                border: 1px #FFA500;
+            }
+
+    </style>
+    <body>
+        <img src ="cart.webp">
+        <h1>Checking Out </h1>
+       
+           
+        <script>
+        function data(){
+                  var a = document.getElementById("firstlast").value;
+                  var b = document.getElementById("email").value;
+                  var c = document.getElementById("card number").value;
+                  
+                  if(a==""||b==""||c=="")
+                  {
+                      alert("All Fields are mendatory")
+                      return false;
+                  }
+                 
+              
+                   else if(c.length<16||c.length>16){
+                  
+                         alert("Number should be of 16 Digits! Please enter 16 Digits")
+                             return false;
+                  
+              }
+                    else if(isNaN(c))
+              {
+                           alert("Only Numnbers are allowed ! Please enter Valid characters")
+                             return false;
+               }  
+                    else if(isNaN(c))
+              {
+                           alert("Only Numnbers are allowed ! Please enter Valid characters")
+                              return false;
+               }   
+                    else {
+                     true;
+              }
+          }
+              </script>
+              
+              <form onsubmit="data()" action="Order Confirmation and Receipt.html">
+              <li> name:           <input type"text" id="firstlast"></li>
+              <li>email:          <input type"text" id="email"></li>
+              <li>cardnumber:     <input type"text" id="card number"></li><br>
+             <input type="submit" Value="Submit Your Data">
+    
+             </form>
+   
+
+              </body>
+</html>
+                
